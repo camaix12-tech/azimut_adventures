@@ -1,0 +1,88 @@
+{
+  "languages": [
+    {
+      "code": "ru",
+      "name": "Русский",
+      "screens": {
+        "welcome_screen": {
+          "text_title": ["Азимут приключений"],
+          "text_description": ["Добро пожаловать в игру!", "Выберите язык для интерфейса"],
+          "button_start": ["Регистрация"],
+          "dropdown_language": ["Выберите язык"],
+          "messages": {
+            "error_no_language": "Выберите язык!",
+            "hint_language_selected": "Язык выбран"
+          },
+          "media": {
+            "logo": "assets/logo.png",
+            "welcome_gif": "assets/welcome.gif"
+          },
+          "dynamic_keys": {
+            "special_button": "Активировать игру"
+          }
+        },
+        "registration_screen": {
+          "text_title": ["Регистрация участника"],
+          "text_description": ["Введите свои данные для начала игры"],
+          "label_first_name": ["Имя / Ник"],
+          "label_last_name": ["Фамилия (необязательно)"],
+          "label_description": ["Небольшое описание о себе"],
+          "button_register": ["Зарегистрироваться"],
+          "text_photo_hint": ["Нажмите, чтобы сделать фото"],
+          "messages": {
+            "error_invalid_name": "Введите корректное имя",
+            "hint_photo_taken": "Фото сделано"
+          },
+          "media": {
+            "avatar_placeholder": "assets/avatar_placeholder.png"
+          },
+          "dynamic_keys": {
+            "skip_photo": "Пропустить фото"
+          }
+        }
+      }
+    },
+    {
+      "code": "en",
+      "name": "English",
+      "screens": {
+        "welcome_screen": {
+          "text_title": ["Azimuth Adventures"],
+          "text_description": ["Welcome to the game!", "Select your interface language"],
+          "button_start": ["Registration"],
+          "dropdown_language": ["Choose language"],
+          "messages": {
+            "error_no_language": "Please select a language!",
+            "hint_language_selected": "Language selected"
+          },
+          "media": {
+            "logo": "assets/logo.png",
+            "welcome_gif": "assets/welcome.gif"
+          },
+          "dynamic_keys": {
+            "special_button": "Activate game"
+          }
+        },
+        "registration_screen": {
+          "text_title": ["Player Registration"],
+          "text_description": ["Enter your details to start the game"],
+          "label_first_name": ["First Name / Nick"],
+          "label_last_name": ["Last Name (optional)"],
+          "label_description": ["Short description about yourself"],
+          "button_register": ["Register"],
+          "text_photo_hint": ["Tap to take photo"],
+          "messages": {
+            "error_invalid_name": "Enter a valid name",
+            "hint_photo_taken": "Photo taken"
+          },
+          "media": {
+            "avatar_placeholder": "assets/avatar_placeholder.png"
+          },
+          "dynamic_keys": {
+            "skip_photo": "Skip photo"
+          }
+        }
+      }
+    }
+  ]
+}
